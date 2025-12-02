@@ -1,0 +1,27 @@
+h3{
+    color: firebrick;
+    background-color: darksalmon;
+    
+}
+
+table, th, td{
+    border: 2px solid darkgreen;
+    border-spacing: inherit ;
+}
+
+.itbody
+{
+    background-color: bisque;
+    border: 4cm solid black;
+    margin: 40px 100px;
+    padding: 30px;
+}
+.it1{
+    color: darkblue;
+    font-size: x-large;
+    text-shadow:  3cm;
+}
+table{
+    margin: 40px
+    padding: 40px;
+}
